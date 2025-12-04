@@ -98,5 +98,5 @@ View the balance stored for the current user.
 
 ---
 
-## 📦 Project Structure
+
 
